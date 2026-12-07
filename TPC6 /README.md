@@ -1,4 +1,4 @@
-# TPC3: Corrida para o 100
+# TPC6: Dados meteorológicos
 
 ## Autor
 - Alice Rouget Campos
