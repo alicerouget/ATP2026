@@ -10,4 +10,4 @@ O trabalho consiste no desenvolvimento do jogo «Corrida para o 100», no qual o
 
 
 ## Resultados
--  (Ver em pasta TPC3 ficheiro "TPC 3.ipynb)
+-  https://github.com/alicerouget/ATP2026/blob/main/TPC3/TPC%203.ipynb (Ver em pasta TPC3 ficheiro "TPC 3.ipynb)
