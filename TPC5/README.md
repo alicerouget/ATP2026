@@ -1,4 +1,4 @@
-# TPC3: Corrida para o 100
+# TPC5: Corrida para o 100
 
 ## Autor
 - Alice Rouget Campos
@@ -6,8 +6,8 @@
 - ![foto](<img width="1536" height="2048" alt="foto de perfil" src="https://github.com/user-attachments/assets/3c7f2633-c5cb-4f57-8302-067a01696751" />
 
 ## Resumo
-O trabalho consiste no desenvolvimento do jogo «Corrida para o 100», no qual o jogador e o computador alternam jogadas, adicionando um valor entre 1 e 10 ao total. O objetivo é atingir exatamente 100 para vencer. O programa apresenta dois modos de jogo: no primeiro, o computador começa e utiliza uma estratégia que lhe garante a vitória. No segundo, o computador joga em segundo lugar, podendo vencer ou perder consoante as escolhas do jogador. A implementação utiliza ciclos, condições e listas para controlar as jogadas e determinar o vencedor.
+O trabalho consiste na criação de um programa em Python que permite realizar várias operações sobre uma lista de números através de um menu interativo. O utilizador pode criar uma lista com números aleatórios ou introduzir os seus próprios valores. O programa permite calcular a soma e a média, identificar o maior e o menor elemento e verificar se a lista está ordenada por ordem crescente ou decrescente. Inclui ainda uma funcionalidade de pesquisa de elementos, indicando a sua posição na lista. O programa utiliza ciclos, condições, listas e a biblioteca random.
 
 
 ## Resultados
--  https://github.com/alicerouget/ATP2026/blob/main/TPC3/TPC%203.ipynb (Ver em pasta TPC3 ficheiro "TPC 3.ipynb)
+-  https://github.com/alicerouget/ATP2026/blob/main/TPC5/TPC5.py (Ver em pasta TPC5 ficheiro "TPC5.py)
